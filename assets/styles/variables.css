@@ -1,0 +1,13 @@
+:root {
+  /* === Colors === */
+  --color-white: #fff;
+  --color-black: #000;
+  --color-grey-300: #c5c6ce;
+  --color-grey-200: #d8d8d8;
+  --color-navy-950: #00001a;
+  --color-navy-600: #5e607a;
+  --color-gold-400: #e9aa52;
+  --color-red-500: #f15d51;
+  /* === Typography === */
+  --font-main: "Inter", sans-serif;
+}

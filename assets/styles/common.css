@@ -1,0 +1,68 @@
+/* === Title === */
+.title {
+  font-weight: 800;
+}
+.title--big {
+  font-size: clamp(2.5rem, 1.357rem + 2.381vw, 3.5rem); /* min: 40px, max: 56px */
+  line-height: 1;
+}
+.title--medium {
+  font-size: 1.25rem;
+  line-height: 1.2; /* 24/20 */
+}
+.title--small {
+  font-size: 1.125rem;
+  line-height: 1.33333333; /* 24/18 */
+}
+
+/* === Label === */
+.label {
+  font-weight: 700;
+  font-size: 2rem;
+  line-height: 1;
+}
+
+/* === Text === */
+.text p:not(:last-child) {
+  margin-bottom: 0.625rem;
+}
+
+/* === Button === */
+.button {
+  min-height: 3rem;
+  display: -webkit-inline-box;
+  display: -ms-inline-flexbox;
+  display: inline-flex;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 0.5rem 2rem;
+  background-color: var(--color-red-500);
+  font-weight: 700;
+  font-size: 0.875rem;
+  line-height: 1.71428571; /* 24/14 */
+  letter-spacing: 0.2737rem;
+  color: var(--color-navy-950);
+  text-transform: uppercase;
+  -webkit-transition: all 0.4s;
+  transition: all 0.4s;
+}
+.button:is(:hover, :focus-visible) {
+  background-color: var(--color-navy-950);
+  color: var(--color-white);
+}
+
+/* === Section === */
+.section {
+  padding-bottom: 4rem;
+}
+.section:first-child {
+  padding-top: clamp(5.5rem, -1.929rem + 15.476vw, 12rem); /* min: 88px, max: 192px */
+  padding-bottom: 4rem;
+}
+.section:last-child {
+  padding-bottom: clamp(5rem, 1.786rem + 6.696vw, 7.813rem); /* min: 80px, max: 125px */
+}
